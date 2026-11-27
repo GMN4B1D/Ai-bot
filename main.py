@@ -14,7 +14,7 @@ from telegram.ext import (
     filters,
 )
 
-TOKEN = os.environ["9080128377:AAEqONjWSHEv5ddU4yja2GECmdMKB23TvQg"]
+TOKEN = os.environ["9080128377:AAH7_FHBcwqj9abledu_2Qon0DAJC_kxwtc"]
 API_KEY = os.environ["AQ.Ab8RN6IJbsWZlDMsOKAIjoc3j1Q4SElQ6celbUEOZ-bRCGmtQw"]
 
 MODEL = "gemini-2.5-flash"
