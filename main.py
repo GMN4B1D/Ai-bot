@@ -19,7 +19,6 @@ from telegram.ext import (
 
 TOKEN = os.environ["9080128377:AAFNSiDgHcpm1x6PTAtqD-4wyaqg3iaLVKM"]
 GEMINI_API_KEY = os.environ["AQ.Ab8RN6IJbsWZlDMsOKAIjoc3j1Q4SElQ6celbUEOZ-bRCGmtQw"]
-
 MODEL = "gemini-2.5-flash"
 
 GEMINI_URL = (
